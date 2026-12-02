@@ -11,14 +11,14 @@ if (textInput === undefined) {
     process.exit(EXIT_FAILURE);
 }
 
-if (textInput.trim() === "") {
+if (textInput.trim() === '') {
     console.error(MSG_INVALID_INPUT);
     process.exit(EXIT_FAILURE);
 }
 
-let reverseText = '';
+let reversedText = '';
 for (let i = textInput.length - 1; i >= 0; i--) {
-    reverseText += textInput[i];
+    reversedText += textInput[i];
 }
-console.log(reverseText);
+console.log(reversedText);
 

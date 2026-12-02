@@ -23,17 +23,16 @@ if (!Number.isInteger(testedNumber) || testedNumber <= 1) {
     process.exit(EXIT_FAILURE);
 }
 
-let dividersCount = 0;
-for (let i = 1; i <= testedNumber; i++) {
+let isPrimeNumb = true;
+for (let i = 2; i * i <= testedNumber; i++) {
     if (testedNumber % i === 0) {
-        dividersCount++;
-    }
-    if (dividersCount === 3) {
-        console.log(`Number ${testedNumberInput} is not a prime number.`);
+        isPrimeNumb = false;
         break;
     }
-    if (i === testedNumber) {
-        console.log(`Number ${testedNumberInput} is indeed a prime number.`);
-        break;
-    }
+}
+
+if (isPrimeNumb === true) {
+    console.log(`Number ${testedNumber} is indeed a prime number.`);
+} else {
+    console.log(`Number ${testedNumber} is not a prime number.`);
 }
